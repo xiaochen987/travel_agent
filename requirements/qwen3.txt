@@ -1,0 +1,16 @@
+# Qwen3 RAG系统依赖
+
+# 核心依赖
+torch>=2.0.0
+transformers>=4.35.0
+numpy>=1.24.0
+
+# ModelScope（用于从ModelScope加载模型）
+modelscope>=1.0.0
+
+# 可选：GPU加速
+# torch>=2.0.0+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+
+# 可选：量化支持
+# bitsandbytes>=0.41.0
+# accelerate>=0.24.0

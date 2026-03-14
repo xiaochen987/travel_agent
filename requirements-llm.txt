@@ -1,0 +1,19 @@
+# LLM 集成依赖
+
+# OpenAI
+langchain-openai>=0.1.0
+
+# Anthropic Claude
+langchain-anthropic>=0.1.0
+
+# 本地模型 (Ollama)
+langchain-ollama>=0.1.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# LangChain 核心
+langchain-core>=0.3.0
+
+# LangGraph (可选)
+langgraph>=0.2.0

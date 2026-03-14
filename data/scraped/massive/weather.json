@@ -1,0 +1,1623 @@
+{
+  "success": true,
+  "count": 49,
+  "data": {
+    "东京": {
+      "current": {
+        "city": "东京",
+        "temperature": 9.6,
+        "humidity": 41,
+        "weather": "晴朗",
+        "wind_speed": 2.8,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 9.9,
+          "min_temp": 0.8,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 10.9,
+          "min_temp": 3.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 7.7,
+          "min_temp": 3.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "大阪": {
+      "current": {
+        "city": "大阪",
+        "temperature": 9.7,
+        "humidity": 50,
+        "weather": "晴朗",
+        "wind_speed": 5.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 10.0,
+          "min_temp": 0.5,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 12.8,
+          "min_temp": 1.3,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 10.2,
+          "min_temp": 2.9,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "京都": {
+      "current": {
+        "city": "京都",
+        "temperature": 10.0,
+        "humidity": 43,
+        "weather": "晴朗",
+        "wind_speed": 7.3,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 10.1,
+          "min_temp": -0.5,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 11.6,
+          "min_temp": -0.5,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 9.6,
+          "min_temp": 1.4,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "北海道": {
+      "current": {
+        "city": "北海道",
+        "temperature": 2.5,
+        "humidity": 64,
+        "weather": "部分多云",
+        "wind_speed": 16.5,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 2.5,
+          "min_temp": -5.7,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 1.4,
+          "min_temp": -1.6,
+          "weather": "未知",
+          "precipitation": 1.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 2.5,
+          "min_temp": 0.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "福冈": {
+      "current": {
+        "city": "福冈",
+        "temperature": 11.2,
+        "humidity": 43,
+        "weather": "晴朗",
+        "wind_speed": 9.8,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 11.4,
+          "min_temp": 4.3,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 12.0,
+          "min_temp": 6.5,
+          "weather": "毛毛雨",
+          "precipitation": 0.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 9.8,
+          "min_temp": 7.0,
+          "weather": "毛毛雨",
+          "precipitation": 1.6
+        }
+      ]
+    },
+    "冲绳": {
+      "current": {
+        "city": "冲绳",
+        "temperature": 20.7,
+        "humidity": 44,
+        "weather": "部分多云",
+        "wind_speed": 6.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 20.9,
+          "min_temp": 16.8,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 18.8,
+          "min_temp": 15.4,
+          "weather": "阵雨",
+          "precipitation": 6.6
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 17.9,
+          "min_temp": 14.9,
+          "weather": "阵雨",
+          "precipitation": 1.4
+        }
+      ]
+    },
+    "名古屋": {
+      "current": {
+        "city": "名古屋",
+        "temperature": 10.8,
+        "humidity": 31,
+        "weather": "晴朗",
+        "wind_speed": 5.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 11.2,
+          "min_temp": -0.5,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 12.9,
+          "min_temp": 0.9,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 11.3,
+          "min_temp": 2.1,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "首尔": {
+      "current": {
+        "city": "首尔",
+        "temperature": 7.3,
+        "humidity": 49,
+        "weather": "大部分晴朗",
+        "wind_speed": 5.9,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 7.7,
+          "min_temp": -1.5,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 11.5,
+          "min_temp": -1.3,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 11.0,
+          "min_temp": -0.0,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "釜山": {
+      "current": {
+        "city": "釜山",
+        "temperature": 11.5,
+        "humidity": 55,
+        "weather": "晴朗",
+        "wind_speed": 8.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 11.5,
+          "min_temp": 3.0,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 11.4,
+          "min_temp": 3.0,
+          "weather": "毛毛雨",
+          "precipitation": 0.6
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 9.9,
+          "min_temp": 3.8,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "济州": {
+      "current": {
+        "city": "济州",
+        "temperature": 8.1,
+        "humidity": 69,
+        "weather": "晴朗",
+        "wind_speed": 11.3,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 8.2,
+          "min_temp": 2.2,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 9.4,
+          "min_temp": 5.1,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 10.7,
+          "min_temp": 5.6,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "曼谷": {
+      "current": {
+        "city": "曼谷",
+        "temperature": 33.2,
+        "humidity": 43,
+        "weather": "阴天",
+        "wind_speed": 5.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 34.3,
+          "min_temp": 25.9,
+          "weather": "阵雨",
+          "precipitation": 0.6
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 35.0,
+          "min_temp": 26.4,
+          "weather": "阵雨",
+          "precipitation": 0.5
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 34.1,
+          "min_temp": 24.5,
+          "weather": "阵雨",
+          "precipitation": 0.8
+        }
+      ]
+    },
+    "清迈": {
+      "current": {
+        "city": "清迈",
+        "temperature": 28.8,
+        "humidity": 61,
+        "weather": "阵雨",
+        "wind_speed": 4.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 30.1,
+          "min_temp": 22.1,
+          "weather": "阵雨",
+          "precipitation": 6.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 28.4,
+          "min_temp": 21.2,
+          "weather": "雷雨",
+          "precipitation": 14.4
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 28.4,
+          "min_temp": 21.0,
+          "weather": "雷雨",
+          "precipitation": 13.1
+        }
+      ]
+    },
+    "普吉": {
+      "current": {
+        "city": "普吉",
+        "temperature": 29.4,
+        "humidity": 66,
+        "weather": "大部分晴朗",
+        "wind_speed": 14.9,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 30.5,
+          "min_temp": 27.4,
+          "weather": "阴天",
+          "precipitation": 0.1
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 31.9,
+          "min_temp": 27.0,
+          "weather": "阵雨",
+          "precipitation": 0.4
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 31.5,
+          "min_temp": 27.3,
+          "weather": "部分多云",
+          "precipitation": 0.1
+        }
+      ]
+    },
+    "芭提雅": {
+      "current": {
+        "city": "芭提雅",
+        "temperature": 31.0,
+        "humidity": 51,
+        "weather": "晴朗",
+        "wind_speed": 5.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 31.2,
+          "min_temp": 27.6,
+          "weather": "部分多云",
+          "precipitation": 0.2
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 30.0,
+          "min_temp": 27.6,
+          "weather": "阵雨",
+          "precipitation": 0.5
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 30.8,
+          "min_temp": 26.6,
+          "weather": "阵雨",
+          "precipitation": 3.8
+        }
+      ]
+    },
+    "新加坡": {
+      "current": {
+        "city": "新加坡",
+        "temperature": 32.1,
+        "humidity": 51,
+        "weather": "部分多云",
+        "wind_speed": 11.6,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 33.3,
+          "min_temp": 23.9,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 31.6,
+          "min_temp": 24.9,
+          "weather": "阴天",
+          "precipitation": 0.2
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 30.5,
+          "min_temp": 24.7,
+          "weather": "阵雨",
+          "precipitation": 2.3
+        }
+      ]
+    },
+    "吉隆坡": {
+      "current": {
+        "city": "吉隆坡",
+        "temperature": 32.8,
+        "humidity": 44,
+        "weather": "部分多云",
+        "wind_speed": 0.4,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 34.6,
+          "min_temp": 25.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 33.7,
+          "min_temp": 25.0,
+          "weather": "雷雨",
+          "precipitation": 6.6
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 33.8,
+          "min_temp": 24.4,
+          "weather": "雷雨",
+          "precipitation": 3.4
+        }
+      ]
+    },
+    "槟城": {
+      "current": {
+        "city": "槟城",
+        "temperature": 32.2,
+        "humidity": 51,
+        "weather": "部分多云",
+        "wind_speed": 2.6,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 33.1,
+          "min_temp": 27.2,
+          "weather": "雷雨",
+          "precipitation": 3.9
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 33.2,
+          "min_temp": 26.4,
+          "weather": "阴天",
+          "precipitation": 0.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 32.9,
+          "min_temp": 26.4,
+          "weather": "阵雨",
+          "precipitation": 1.3
+        }
+      ]
+    },
+    "河内": {
+      "current": {
+        "city": "河内",
+        "temperature": 22.7,
+        "humidity": 69,
+        "weather": "部分多云",
+        "wind_speed": 5.8,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 23.7,
+          "min_temp": 16.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 24.9,
+          "min_temp": 18.2,
+          "weather": "阴天",
+          "precipitation": 0.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 26.1,
+          "min_temp": 18.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "胡志明市": {
+      "current": {
+        "city": "胡志明市",
+        "temperature": 32.0,
+        "humidity": 51,
+        "weather": "大部分晴朗",
+        "wind_speed": 1.9,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 33.6,
+          "min_temp": 23.5,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 34.3,
+          "min_temp": 23.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 33.7,
+          "min_temp": 24.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "雅加达": {
+      "current": {
+        "city": "雅加达",
+        "temperature": 31.6,
+        "humidity": 59,
+        "weather": "部分多云",
+        "wind_speed": 9.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 32.0,
+          "min_temp": 24.0,
+          "weather": "阵雨",
+          "precipitation": 2.9
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 33.5,
+          "min_temp": 24.1,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 33.7,
+          "min_temp": 23.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "巴厘岛": {
+      "current": {
+        "city": "巴厘岛",
+        "temperature": 28.3,
+        "humidity": 68,
+        "weather": "部分多云",
+        "wind_speed": 17.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 28.3,
+          "min_temp": 22.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 28.9,
+          "min_temp": 22.7,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 29.3,
+          "min_temp": 22.6,
+          "weather": "阵雨",
+          "precipitation": 0.8
+        }
+      ]
+    },
+    "巴黎": {
+      "current": {
+        "city": "巴黎",
+        "temperature": 10.9,
+        "humidity": 80,
+        "weather": "小雨",
+        "wind_speed": 16.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 14.1,
+          "min_temp": 8.3,
+          "weather": "阵雨",
+          "precipitation": 6.7
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 14.4,
+          "min_temp": 5.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 11.3,
+          "min_temp": 6.6,
+          "weather": "中雨",
+          "precipitation": 9.2
+        }
+      ]
+    },
+    "伦敦": {
+      "current": {
+        "city": "伦敦",
+        "temperature": 10.2,
+        "humidity": 95,
+        "weather": "阴天",
+        "wind_speed": 13.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 12.5,
+          "min_temp": 7.7,
+          "weather": "中等毛毛雨",
+          "precipitation": 2.7
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 12.0,
+          "min_temp": 7.1,
+          "weather": "毛毛雨",
+          "precipitation": 0.2
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 11.4,
+          "min_temp": 5.8,
+          "weather": "中雨",
+          "precipitation": 12.8
+        }
+      ]
+    },
+    "罗马": {
+      "current": {
+        "city": "罗马",
+        "temperature": 8.2,
+        "humidity": 94,
+        "weather": "阴天",
+        "wind_speed": 1.9,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 17.4,
+          "min_temp": 8.1,
+          "weather": "阵雨",
+          "precipitation": 0.5
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 14.9,
+          "min_temp": 10.6,
+          "weather": "雷雨",
+          "precipitation": 16.6
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 15.5,
+          "min_temp": 9.1,
+          "weather": "雷雨",
+          "precipitation": 1.2
+        }
+      ]
+    },
+    "巴塞罗那": {
+      "current": {
+        "city": "巴塞罗那",
+        "temperature": 9.0,
+        "humidity": 93,
+        "weather": "大部分晴朗",
+        "wind_speed": 6.4,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 16.9,
+          "min_temp": 8.7,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 16.6,
+          "min_temp": 9.5,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 17.6,
+          "min_temp": 9.1,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "阿姆斯特丹": {
+      "current": {
+        "city": "阿姆斯特丹",
+        "temperature": 9.0,
+        "humidity": 91,
+        "weather": "阴天",
+        "wind_speed": 20.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 11.3,
+          "min_temp": 7.7,
+          "weather": "小雨",
+          "precipitation": 6.8
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 11.1,
+          "min_temp": 5.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 10.3,
+          "min_temp": 5.1,
+          "weather": "小雨",
+          "precipitation": 9.98
+        }
+      ]
+    },
+    "布拉格": {
+      "current": {
+        "city": "布拉格",
+        "temperature": 4.1,
+        "humidity": 82,
+        "weather": "晴朗",
+        "wind_speed": 3.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 15.9,
+          "min_temp": 3.9,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 11.5,
+          "min_temp": 7.1,
+          "weather": "小雨",
+          "precipitation": 3.3
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 16.2,
+          "min_temp": 1.2,
+          "weather": "雾",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "维也纳": {
+      "current": {
+        "city": "维也纳",
+        "temperature": 5.5,
+        "humidity": 83,
+        "weather": "晴朗",
+        "wind_speed": 2.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 17.1,
+          "min_temp": 5.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 14.1,
+          "min_temp": 7.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 17.3,
+          "min_temp": 4.2,
+          "weather": "雾",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "雅典": {
+      "current": {
+        "city": "雅典",
+        "temperature": 4.5,
+        "humidity": 77,
+        "weather": "阴天",
+        "wind_speed": 4.6,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 16.7,
+          "min_temp": 4.5,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 17.3,
+          "min_temp": 4.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 17.1,
+          "min_temp": 5.4,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "纽约": {
+      "current": {
+        "city": "纽约",
+        "temperature": 16.3,
+        "humidity": 52,
+        "weather": "晴朗",
+        "wind_speed": 6.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 22.5,
+          "min_temp": 9.9,
+          "weather": "小雨",
+          "precipitation": 3.3
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 16.1,
+          "min_temp": 2.4,
+          "weather": "未知",
+          "precipitation": 1.73
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 8.7,
+          "min_temp": 0.8,
+          "weather": "毛毛雨",
+          "precipitation": 0.1
+        }
+      ]
+    },
+    "洛杉矶": {
+      "current": {
+        "city": "洛杉矶",
+        "temperature": 13.3,
+        "humidity": 80,
+        "weather": "晴朗",
+        "wind_speed": 2.4,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-10",
+          "max_temp": 20.5,
+          "min_temp": 12.5,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-11",
+          "max_temp": 25.8,
+          "min_temp": 10.0,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 33.6,
+          "min_temp": 13.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "旧金山": {
+      "current": {
+        "city": "旧金山",
+        "temperature": 11.0,
+        "humidity": 77,
+        "weather": "晴朗",
+        "wind_speed": 10.7,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-10",
+          "max_temp": 18.5,
+          "min_temp": 7.1,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-11",
+          "max_temp": 21.9,
+          "min_temp": 8.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 21.7,
+          "min_temp": 9.9,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "拉斯维加斯": {
+      "current": {
+        "city": "拉斯维加斯",
+        "temperature": 17.9,
+        "humidity": 26,
+        "weather": "晴朗",
+        "wind_speed": 11.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-10",
+          "max_temp": 26.4,
+          "min_temp": 10.5,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-11",
+          "max_temp": 25.9,
+          "min_temp": 12.0,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 28.4,
+          "min_temp": 12.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "夏威夷": {
+      "current": {
+        "city": "夏威夷",
+        "temperature": 24.9,
+        "humidity": 73,
+        "weather": "阴天",
+        "wind_speed": 14.3,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-10",
+          "max_temp": 26.5,
+          "min_temp": 23.7,
+          "weather": "阵雨",
+          "precipitation": 1.1
+        },
+        {
+          "date": "2026-03-11",
+          "max_temp": 24.7,
+          "min_temp": 23.8,
+          "weather": "雷雨",
+          "precipitation": 80.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 25.3,
+          "min_temp": 23.6,
+          "weather": "雷雨",
+          "precipitation": 27.1
+        }
+      ]
+    },
+    "多伦多": {
+      "current": {
+        "city": "多伦多",
+        "temperature": 4.4,
+        "humidity": 80,
+        "weather": "阴天",
+        "wind_speed": 28.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 7.2,
+          "min_temp": 2.3,
+          "weather": "中雨",
+          "precipitation": 11.85
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 1.9,
+          "min_temp": -1.3,
+          "weather": "未知",
+          "precipitation": 1.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 2.4,
+          "min_temp": -1.7,
+          "weather": "未知",
+          "precipitation": 13.4
+        }
+      ]
+    },
+    "温哥华": {
+      "current": {
+        "city": "温哥华",
+        "temperature": 3.3,
+        "humidity": 89,
+        "weather": "阴天",
+        "wind_speed": 6.8,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-10",
+          "max_temp": 4.7,
+          "min_temp": -0.1,
+          "weather": "未知",
+          "precipitation": 4.0
+        },
+        {
+          "date": "2026-03-11",
+          "max_temp": 8.3,
+          "min_temp": 2.0,
+          "weather": "未知",
+          "precipitation": 12.68
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 5.7,
+          "min_temp": 1.7,
+          "weather": "毛毛雨",
+          "precipitation": 1.8
+        }
+      ]
+    },
+    "悉尼": {
+      "current": {
+        "city": "悉尼",
+        "temperature": 31.1,
+        "humidity": 48,
+        "weather": "大部分晴朗",
+        "wind_speed": 9.4,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 31.1,
+          "min_temp": 18.2,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 23.6,
+          "min_temp": 19.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 21.6,
+          "min_temp": 16.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "墨尔本": {
+      "current": {
+        "city": "墨尔本",
+        "temperature": 26.2,
+        "humidity": 36,
+        "weather": "阴天",
+        "wind_speed": 15.9,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 28.9,
+          "min_temp": 15.6,
+          "weather": "阵雨",
+          "precipitation": 0.4
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 19.1,
+          "min_temp": 12.2,
+          "weather": "阵雨",
+          "precipitation": 0.5
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 20.4,
+          "min_temp": 14.2,
+          "weather": "阵雨",
+          "precipitation": 0.9
+        }
+      ]
+    },
+    "北京": {
+      "current": {
+        "city": "北京",
+        "temperature": 14.5,
+        "humidity": 15,
+        "weather": "晴朗",
+        "wind_speed": 8.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 15.2,
+          "min_temp": 3.8,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 13.1,
+          "min_temp": 2.0,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 8.1,
+          "min_temp": 0.6,
+          "weather": "小雨",
+          "precipitation": 1.2
+        }
+      ]
+    },
+    "上海": {
+      "current": {
+        "city": "上海",
+        "temperature": 14.9,
+        "humidity": 43,
+        "weather": "阴天",
+        "wind_speed": 8.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 15.0,
+          "min_temp": 3.4,
+          "weather": "小雨",
+          "precipitation": 0.5
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 14.4,
+          "min_temp": 4.3,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 14.4,
+          "min_temp": 4.1,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "广州": {
+      "current": {
+        "city": "广州",
+        "temperature": 22.2,
+        "humidity": 52,
+        "weather": "部分多云",
+        "wind_speed": 5.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 22.7,
+          "min_temp": 13.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 25.6,
+          "min_temp": 15.5,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 24.7,
+          "min_temp": 14.3,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "深圳": {
+      "current": {
+        "city": "深圳",
+        "temperature": 21.3,
+        "humidity": 58,
+        "weather": "阴天",
+        "wind_speed": 5.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 21.7,
+          "min_temp": 15.7,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 25.6,
+          "min_temp": 15.8,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 22.2,
+          "min_temp": 15.5,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "成都": {
+      "current": {
+        "city": "成都",
+        "temperature": 20.5,
+        "humidity": 50,
+        "weather": "部分多云",
+        "wind_speed": 8.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 22.0,
+          "min_temp": 14.2,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 16.8,
+          "min_temp": 13.7,
+          "weather": "阵雨",
+          "precipitation": 3.1
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 14.3,
+          "min_temp": 12.0,
+          "weather": "小雨",
+          "precipitation": 7.3
+        }
+      ]
+    },
+    "西安": {
+      "current": {
+        "city": "西安",
+        "temperature": 18.0,
+        "humidity": 55,
+        "weather": "晴朗",
+        "wind_speed": 10.0,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 20.0,
+          "min_temp": 7.2,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 20.3,
+          "min_temp": 8.4,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 12.6,
+          "min_temp": 8.3,
+          "weather": "小雨",
+          "precipitation": 11.9
+        }
+      ]
+    },
+    "杭州": {
+      "current": {
+        "city": "杭州",
+        "temperature": 19.2,
+        "humidity": 35,
+        "weather": "晴朗",
+        "wind_speed": 4.5,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 20.1,
+          "min_temp": 3.3,
+          "weather": "小雨",
+          "precipitation": 0.7
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 16.0,
+          "min_temp": 6.4,
+          "weather": "小雨",
+          "precipitation": 0.2
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 15.9,
+          "min_temp": 5.0,
+          "weather": "部分多云",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "厦门": {
+      "current": {
+        "city": "厦门",
+        "temperature": 19.2,
+        "humidity": 48,
+        "weather": "晴朗",
+        "wind_speed": 8.7,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 20.1,
+          "min_temp": 8.9,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 21.7,
+          "min_temp": 10.1,
+          "weather": "大部分晴朗",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 20.1,
+          "min_temp": 10.8,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "香港": {
+      "current": {
+        "city": "香港",
+        "temperature": 21.2,
+        "humidity": 61,
+        "weather": "阴天",
+        "wind_speed": 3.1,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 21.8,
+          "min_temp": 14.3,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 25.4,
+          "min_temp": 13.5,
+          "weather": "雾",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 20.6,
+          "min_temp": 15.2,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "澳门": {
+      "current": {
+        "city": "澳门",
+        "temperature": 21.3,
+        "humidity": 63,
+        "weather": "阴天",
+        "wind_speed": 6.2,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 22.2,
+          "min_temp": 14.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 24.9,
+          "min_temp": 13.7,
+          "weather": "雾",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 21.9,
+          "min_temp": 14.5,
+          "weather": "晴朗",
+          "precipitation": 0.0
+        }
+      ]
+    },
+    "台北": {
+      "current": {
+        "city": "台北",
+        "temperature": 18.4,
+        "humidity": 55,
+        "weather": "部分多云",
+        "wind_speed": 13.6,
+        "unit": "°C"
+      },
+      "forecast": [
+        {
+          "date": "2026-03-11",
+          "max_temp": 18.4,
+          "min_temp": 13.6,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "max_temp": 18.7,
+          "min_temp": 12.7,
+          "weather": "阴天",
+          "precipitation": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "max_temp": 17.3,
+          "min_temp": 11.4,
+          "weather": "阴天",
+          "precipitation": 0.0
+        }
+      ]
+    }
+  }
+}

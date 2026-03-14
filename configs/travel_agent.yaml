@@ -1,0 +1,14 @@
+agent:
+  max_steps: 8
+  planner: rule_based
+  reflection_enabled: true
+  memory_top_k: 5
+
+demo_task:
+  query: "帮我规划一个日本京都5天4晚的行程。我计划3月中旬出行，想看樱花，预算8000元，一个人。要求：（1）推荐必游景点和隐藏打卡地；（2）住宿建议（位置和预算）；（3）美食推荐（人均消费）；（4）交通方案（市内和城际）；（5）费用预算明细；（6）注意事项和实用信息。"
+  destination: "京都"
+  duration_days: 5
+  budget: 8000
+  travelers: 1
+  travel_date: "2025-03-15"
+  preferences: ["文化", "美食", "摄影"]

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-ops-agent"
+version = "0.1.0"
+description = "Travel planning agent with ReAct loop, tool calling, and Hybrid RAG memory."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "OpenAI Codex" }]
+dependencies = [
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+agent = ["langgraph>=0.2.0", "langchain-core>=0.3.0"]
+web = ["streamlit>=1.28.0"]
+dev = ["pytest>=8.2.0"]
+llm = ["langchain-openai>=0.1.0", "langchain-anthropic>=0.1.0", "langchain-ollama>=0.1.0"]
+all = ["travel-ops-agent[agent,web,dev,llm]"]
+
+[project.scripts]
+travel-agent = "travel_agent.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
