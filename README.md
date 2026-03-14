@@ -243,6 +243,3 @@ MIT License
 
 ---
 
-**Happy Coding! 🚀**
-
-*Made with ❤️ by Claude Code*
